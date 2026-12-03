@@ -1,8 +1,8 @@
 # anti-trending
 
-GitHub Trending, minus the AI wrapper of the week.
+GitHub Trending, without the AI agent projects.
 
-Half of GitHub Trending is agentic nonsense now, so it's hard to find the weird and unique repos. This filters them out.
+Half of GitHub Trending is AI agent projects now, so it is hard to find the odd and interesting repos. This hides them. A small hobby script.
 
 ## Usage
 
